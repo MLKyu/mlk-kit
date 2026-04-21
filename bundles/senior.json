@@ -1,0 +1,16 @@
+{
+  "id": "senior",
+  "name": "Senior Developer",
+  "description": "Speed-focused, minimal narration, verification baked in. For experienced devs who want signal over chatter.",
+  "statusline": [
+    "context-gauge",
+    "git-status",
+    "cost-tracker",
+    "session-timer"
+  ],
+  "outputStyles": [
+    "diff-only",
+    "verify-always",
+    "honest-mode"
+  ]
+}

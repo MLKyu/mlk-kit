@@ -1,0 +1,16 @@
+{
+  "id": "debug-focus",
+  "name": "Debug Focus",
+  "description": "For deep debugging sessions. Shows work mode, git diff, and keeps you honest about guesses.",
+  "statusline": [
+    "work-mode",
+    "git-status",
+    "context-gauge",
+    "session-timer"
+  ],
+  "outputStyles": [
+    "clarify-first",
+    "honest-mode",
+    "verify-always"
+  ]
+}

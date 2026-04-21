@@ -1,0 +1,24 @@
+{
+  "name": "mlk-kit",
+  "displayName": "MLK Kit",
+  "version": "0.1.0",
+  "description": "Customize your Claude Code terminal UI (statusline) and response style via composable modules and curated bundles.",
+  "author": {
+    "name": "MLKyu",
+    "email": "mingeek@hanssem.com"
+  },
+  "homepage": "https://github.com/MLKyu/mlk-kit",
+  "repository": "https://github.com/MLKyu/mlk-kit",
+  "license": "MIT",
+  "keywords": [
+    "statusline",
+    "output-style",
+    "customization",
+    "productivity",
+    "team"
+  ],
+  "commands": [
+    "./commands/style.md",
+    "./commands/break.md"
+  ]
+}

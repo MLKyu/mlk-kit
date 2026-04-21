@@ -1,0 +1,12 @@
+{
+  "id": "speedrun",
+  "name": "Speedrun",
+  "description": "Absolute minimum chrome. Just the context gauge and diffs. Go fast, break nothing.",
+  "statusline": [
+    "context-gauge"
+  ],
+  "outputStyles": [
+    "diff-only",
+    "honest-mode"
+  ]
+}

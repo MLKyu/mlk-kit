@@ -1,0 +1,16 @@
+{
+  "id": "vibrant",
+  "name": "Vibrant",
+  "description": "Maximum personality. Your pet, your tomatoes, and colors everywhere. For when you want your terminal to feel alive.",
+  "statusline": [
+    "mini-pet",
+    "context-gauge",
+    "pomodoro",
+    "work-mode",
+    "cost-tracker"
+  ],
+  "outputStyles": [
+    "honest-mode",
+    "session-recap"
+  ]
+}

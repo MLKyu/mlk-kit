@@ -1,0 +1,16 @@
+{
+  "id": "pm-briefing",
+  "name": "PM / Tech Lead Briefing",
+  "description": "Optimized for PMs / tech leads who communicate changes upward. Emphasizes recap, trade-offs, and clarity.",
+  "statusline": [
+    "focus-topic",
+    "cost-tracker",
+    "session-timer"
+  ],
+  "outputStyles": [
+    "plan-first",
+    "tradeoff-radar",
+    "session-recap",
+    "honest-mode"
+  ]
+}

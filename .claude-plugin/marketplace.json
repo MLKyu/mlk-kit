@@ -1,0 +1,17 @@
+{
+  "name": "mlk-kit",
+  "owner": {
+    "name": "MLKyu"
+  },
+  "plugins": [
+    {
+      "name": "mlk-kit",
+      "source": "./",
+      "description": "Customize Claude Code's statusline and response style via composable modules and curated bundles.",
+      "version": "0.1.0",
+      "author": {
+        "name": "MLKyu"
+      }
+    }
+  ]
+}

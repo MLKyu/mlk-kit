@@ -1,0 +1,17 @@
+{
+  "id": "junior-friendly",
+  "name": "Junior Friendly",
+  "description": "Learning-oriented. Plans first, clarifies ambiguity, explains trade-offs, and verifies work.",
+  "statusline": [
+    "work-mode",
+    "git-status",
+    "focus-topic",
+    "session-timer"
+  ],
+  "outputStyles": [
+    "plan-first",
+    "clarify-first",
+    "tradeoff-radar",
+    "verify-always"
+  ]
+}
