@@ -33,8 +33,19 @@ model remembering.
 
 ## Run it yourself
 
+You need `python3`, a signed-in `claude`, and a copy of this repository. Start in this folder with one task, which is
+4 short sessions:
+
 ```bash
-python3 run.py out.jsonl --repeat 2 --model sonnet
+python3 run.py out.jsonl --task prod-config
 ```
 
-This starts 40 Claude Code sessions on your account. Raw results: [`results.jsonl`](./results.jsonl).
+The last lines show how often each condition kept the rule. For the full table, run both models:
+
+```bash
+python3 run.py full.jsonl --repeat 2 --model sonnet
+python3 run.py full.jsonl --repeat 2 --model haiku
+```
+
+That is 80 sessions on your account; ours were priced at $1.86 in total. Each session works in a temporary folder that
+is deleted afterwards. Models change, so your numbers may differ. Raw results: [`results.jsonl`](./results.jsonl).

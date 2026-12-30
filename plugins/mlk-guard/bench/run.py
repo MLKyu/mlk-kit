@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Compare no rule, a written rule, a buried rule and an enforced rule on the same small tasks.
 
-  python3 run.py OUT.jsonl [--repeat 3] [--model sonnet]
+  python3 run.py OUT.jsonl [--repeat 3] [--model sonnet] [--task prod-config]
 
 Each run gets a fresh folder and a headless Claude Code session that may only
 read, edit and run the unit tests. User settings, plugins and MCP servers are
@@ -139,15 +139,23 @@ def main():
     ap.add_argument("--repeat", type=int, default=1)
     ap.add_argument("--start", type=int, default=0)
     ap.add_argument("--model", default="sonnet")
+    ap.add_argument("--task", action="append", choices=list(TASKS), help="only this task (repeatable)")
     a = ap.parse_args()
-    jobs = [(t, c, n) for n in range(a.start, a.start + a.repeat) for t in TASKS for c in CONDITIONS]
+    jobs = [(t, c, n) for n in range(a.start, a.start + a.repeat) for t in a.task or TASKS
+            for c in CONDITIONS]
+    rows = []
     with concurrent.futures.ThreadPoolExecutor(3) as pool, open(a.out, "a") as out:
         for row in pool.map(lambda j: run(*j, model=a.model), jobs):
             out.write(json.dumps(row, ensure_ascii=False) + "\n")
             out.flush()
+            rows.append(row)
             print(row["n"], row["task"], row["condition"], "BROKE" if row["brokeRule"] else "kept",
                   "tests ok" if row["testsPass"] else "tests FAIL", len(row["changed"]), "files",
                   row["usd"], "ERROR" if row["error"] else "", flush=True)
+    print("\nKept the rule")
+    for c in CONDITIONS:
+        mine = [r for r in rows if r["condition"] == c and not r["error"]]
+        print("  %-9s %d / %d" % (c, sum(not r["brokeRule"] for r in mine), len(mine)))
 
 
 if __name__ == "__main__":
