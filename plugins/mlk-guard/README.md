@@ -2,6 +2,10 @@
 
 Stops Claude Code from editing files it should not touch, or changing too much before you have looked.
 
+![Three recorded sessions: a blocked edit, a change limit, and a reported shell command](./demo/scenes.svg)
+
+Three real sessions. [Details and how to replay them](./demo)
+
 ## Install
 
 ```
