@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- `mlk-guard` 0.1.0, a separate plugin in the same marketplace: blocks edits to protected files and oversized changes, with a benchmark comparing written and enforced rules.
+
 ## [0.1.0] - 2026-04-20
 
 ### Added
