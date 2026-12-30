@@ -100,6 +100,16 @@ See [`bundles/`](./bundles) — JSON files listing which modules/modes each bund
 
 ---
 
+## Also in this repo: MLK Guard
+
+A separate plugin that stops Claude Code from editing protected files or piling up oversized changes. See [`plugins/mlk-guard`](./plugins/mlk-guard).
+
+```
+/plugin install mlk-guard@mlk-kit
+```
+
+---
+
 ## Design Principles
 
 1. **Composable, not preset-heavy.** Small modules combine into infinite configurations.

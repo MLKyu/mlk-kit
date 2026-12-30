@@ -12,6 +12,15 @@
       "author": {
         "name": "MLKyu"
       }
+    },
+    {
+      "name": "mlk-guard",
+      "source": "./plugins/mlk-guard",
+      "description": "Stops Claude Code from editing protected files or piling up oversized changes. Enforced by hooks, not by prompt.",
+      "version": "0.1.0",
+      "author": {
+        "name": "MLKyu"
+      }
     }
   ]
 }

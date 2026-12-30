@@ -1,0 +1,11 @@
+{
+  "name": "mlk-guard",
+  "displayName": "MLK Guard",
+  "version": "0.1.0",
+  "description": "Stops Claude Code from editing protected files or piling up oversized changes. Enforced by hooks, not by prompt.",
+  "author": { "name": "MLKyu" },
+  "homepage": "https://github.com/MLKyu/mlk-kit/tree/main/plugins/mlk-guard",
+  "repository": "https://github.com/MLKyu/mlk-kit",
+  "license": "MIT",
+  "keywords": ["hooks", "guardrails", "safety", "agent"]
+}
